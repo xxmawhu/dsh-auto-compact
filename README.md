@@ -53,7 +53,7 @@ dsh plugin --profile <profile> add @mashinwhu/dsh-auto-compact
 dsh --profile <profile>
 ```
 
-需要固定版本时写 `@mashinwhu/dsh-auto-compact@<版本>`，例如 `@mashinwhu/dsh-auto-compact@0.1.0`。
+需要固定版本时写 `@mashinwhu/dsh-auto-compact@<版本>`，例如 `@mashinwhu/dsh-auto-compact@0.1.1`。
 
 npm 上未加 scope 的同名包 `dsh-auto-compact` 是另一个项目，不是本仓库的发布产物。
 

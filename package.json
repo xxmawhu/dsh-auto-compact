@@ -1,6 +1,6 @@
 {
   "name": "@mashinwhu/dsh-auto-compact",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH (DeepSeek Harness) plugin: compact an idle session once its context exceeds a configurable token threshold (default 200000).",
   "type": "module",
   "license": "MIT",

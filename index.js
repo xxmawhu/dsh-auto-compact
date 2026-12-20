@@ -53,7 +53,6 @@ export function apply(ctx, rawConfig = {}) {
     let state = states.get(agent)
     if (state === undefined) {
       state = {
-        lastTokens: 0,
         latch: false,
         pending: false,
         compacting: false,
@@ -144,7 +143,6 @@ export function apply(ctx, rawConfig = {}) {
     if (disposed) return
     const state = stateOf(agent)
     const tokens = measureContext(agent)
-    state.lastTokens = tokens
 
     if (tokens <= config.thresholdTokens) {
       // Dropping back below the threshold re-arms the one-shot trigger.

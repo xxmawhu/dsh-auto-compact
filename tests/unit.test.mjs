@@ -16,7 +16,7 @@ function createHarness(options = {}) {
   let tokens = options.tokens ?? 0
   let measureError = options.measureError ?? null
   let pressure = options.pressure ?? undefined
-  let command = options.command ?? (async () => ({ result: { kind: 'ok', text: 'compacted' } }))
+  const command = options.command ?? (async () => ({ result: { kind: 'ok', text: 'compacted' } }))
   let listError = options.listError ?? null
 
   const ctx = {
@@ -71,9 +71,6 @@ function createHarness(options = {}) {
     },
     setPressure(value) {
       pressure = value
-    },
-    setCommand(fn) {
-      command = fn
     },
     setListError(error) {
       listError = error
