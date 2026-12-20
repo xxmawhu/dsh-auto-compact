@@ -1,0 +1,35 @@
+# Node
+node_modules/
+coverage/
+*.tsbuildinfo
+
+# 运行时目录（不进入版本控制）
+issues/
+plan/
+end_task/
+data/
+memory/*
+!memory/.gitkeep
+tmp-issues/
+/.var/
+
+# 测试产物（tests/.tmp* 沙箱目录）
+tests/.tmp*/
+
+# 项目根禁止任何形态 AGENTS.md（软链/实体/断链/目录），规则唯一来源 ~/.config/opencode/AGENTS.md
+/AGENTS.md
+
+# 日志
+log/
+*.log
+
+# npm
+.npm/
+*.tgz
+
+# 系统
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

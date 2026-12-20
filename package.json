@@ -1,0 +1,60 @@
+{
+  "name": "@mashinwhu/dsh-auto-compact",
+  "version": "0.1.0",
+  "description": "DSH (DeepSeek Harness) plugin: compact an idle session once its context exceeds a configurable token threshold (default 200000).",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "compaction",
+    "compact",
+    "context"
+  ],
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write \"{index.js,tests/**/*.mjs,*.json,*.md,*.yml}\"",
+    "format:check": "prettier --check \"{index.js,tests/**/*.mjs,*.json,*.md,*.yml}\"",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run lint && npm run format:check && npm run test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "eslint": "^9.16.0",
+    "prettier": "^3.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xxmawhu/dsh-auto-compact.git"
+  },
+  "homepage": "https://github.com/xxmawhu/dsh-auto-compact#readme",
+  "bugs": {
+    "url": "https://github.com/xxmawhu/dsh-auto-compact/issues"
+  }
+}

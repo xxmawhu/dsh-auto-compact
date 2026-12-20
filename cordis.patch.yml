@@ -1,0 +1,7 @@
+# DSH bundle patch: insert the auto-compact plugin into a profile's plugin layer.
+# Installed with: dsh plugin --profile <profile> add @mashinwhu/dsh-auto-compact
+- insert:
+    - id: auto-compact
+      name: '@mashinwhu/dsh-auto-compact'
+      config:
+        thresholdTokens: 200000

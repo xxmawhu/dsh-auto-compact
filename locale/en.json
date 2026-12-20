@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto compact",
+    "description": "Monitors context length on session events and triggers the compaction command once after 200k tokens, only when the session is idle."
+  }
+}
