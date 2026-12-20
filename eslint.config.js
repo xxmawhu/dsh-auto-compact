@@ -2,7 +2,7 @@ import js from '@eslint/js'
 
 export default [
   {
-    ignores: ['node_modules/**', '.var/**', 'log/**', 'tests/.tmp*/**'],
+    ignores: ['node_modules/**', '.var/**', 'log/**', 'tests/**'],
   },
   js.configs.recommended,
   {

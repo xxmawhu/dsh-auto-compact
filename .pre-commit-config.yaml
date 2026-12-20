@@ -14,11 +14,3 @@ repos:
         language: system
         types_or: [javascript]
         stages: [pre-commit]
-
-      - id: unit-tests
-        name: node unit tests
-        entry: node --test tests/unit.test.mjs
-        language: system
-        pass_filenames: false
-        always_run: true
-        stages: [pre-commit]

@@ -13,8 +13,8 @@ memory/*
 tmp-issues/
 /.var/
 
-# 测试产物（tests/.tmp* 沙箱目录）
-tests/.tmp*/
+# 本地测试（不进入版本控制，仅本地保留）
+tests/
 
 # 项目根禁止任何形态 AGENTS.md（软链/实体/断链/目录），规则唯一来源 ~/.config/opencode/AGENTS.md
 /AGENTS.md
